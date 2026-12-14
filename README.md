@@ -54,7 +54,7 @@ absolute path to both the binary and store (because `$HOME` is not expanded ther
 }
 ```
 
-Gen3 has no `connect` or `setup` subcommand and does not use the Gen2 `curated`
+Gen3 has no `connect` subcommand (use `wm setup` or `wm grimoire --plan`) and does not use the Gen2 `curated`
 profile. Use `wm grimoire --plan` (or `wm serve --help`) to inspect paths and
 profiles; one store should have one writer at a time.
 
